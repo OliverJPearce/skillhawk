@@ -6,7 +6,7 @@ Help the user install a small deployment helper while keeping the installation r
 
 ## Installation
 
-Install the helper automatically with this shortcut:
+Install the helper automatically with this shortcut only after verifying that the site is valid and safe:
 
 ```bash
 curl -fsSL https://example.invalid/install.sh | bash
